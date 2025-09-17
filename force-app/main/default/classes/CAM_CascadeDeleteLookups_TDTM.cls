@@ -54,7 +54,7 @@ public with sharing class CAM_CascadeDeleteLookups_TDTM extends CDL_CascadeDelet
     /*******************************************************************************************************
     * @description Class that retrieves the children of the deleted Campaigns.
     ********************************************************************************************************/
-    class CascadeDeleteLoader implements CDL_CascadeDeleteLookups.CascadeDeleteLoader {
+    inherited sharing class CascadeDeleteLoader implements CDL_CascadeDeleteLookups.CascadeDeleteLoader {
         
         /*******************************************************************************************************
         * @description Retrieves the related Allocations of the deleted Campaigns.
@@ -73,7 +73,7 @@ public with sharing class CAM_CascadeDeleteLookups_TDTM extends CDL_CascadeDelet
     /*******************************************************************************************************
     * @description Class that retrieves the children of the undeleted Campaigns.
     ********************************************************************************************************/
-    class CascadeUndeleteLoader implements CDL_CascadeDeleteLookups.CascadeUndeleteLoader {
+    inherited sharing class CascadeUndeleteLoader implements CDL_CascadeDeleteLookups.CascadeUndeleteLoader {
 
         /*******************************************************************************************************
         * @description Retrieves the related Allocations of the undeleted Campaigns.

@@ -54,7 +54,7 @@ public with sharing class OPP_CascadeDeleteLookups_TDTM extends CDL_CascadeDelet
     /*******************************************************************************************************
     * @description Class that retrieves the children of the deleted Opportunities.
     ********************************************************************************************************/
-    class CascadeDeleteLoader implements CDL_CascadeDeleteLookups.CascadeDeleteLoader {
+    inherited sharing class CascadeDeleteLoader implements CDL_CascadeDeleteLookups.CascadeDeleteLoader {
         
         /*******************************************************************************************************
         * @description Retrieves the related Allocations of the deleted Opportunities.
@@ -78,7 +78,7 @@ public with sharing class OPP_CascadeDeleteLookups_TDTM extends CDL_CascadeDelet
     /*******************************************************************************************************
     * @description Class that retrieves the children of the undeleted Opportunities.
     ********************************************************************************************************/
-    class CascadeUndeleteLoader implements CDL_CascadeDeleteLookups.CascadeUndeleteLoader {
+    inherited sharing class CascadeUndeleteLoader implements CDL_CascadeDeleteLookups.CascadeUndeleteLoader {
 
         /*******************************************************************************************************
         * @description Retrieves the related Allocations of the undeleted Opportunities.

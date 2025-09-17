@@ -54,7 +54,7 @@ public with sharing class ACCT_CascadeDeleteLookups_TDTM extends CDL_CascadeDele
     /*******************************************************************************************************
     * @description Class that retrieves the children of the deleted Accounts.
     ********************************************************************************************************/
-    class CascadeDeleteLoader implements CDL_CascadeDeleteLookups.CascadeDeleteLoader {
+    inherited sharing class CascadeDeleteLoader implements CDL_CascadeDeleteLookups.CascadeDeleteLoader {
         
         /*******************************************************************************************************
         * @description Retrieves the related Relationships, Recurring Donations, Allocations.
@@ -141,7 +141,7 @@ public with sharing class ACCT_CascadeDeleteLookups_TDTM extends CDL_CascadeDele
     /*******************************************************************************************************
     * @description Class that retrieves the first children group of the undeleted Accounts.
     ********************************************************************************************************/
-    class FirstCascadeUndeleteLoader implements CDL_CascadeDeleteLookups.CascadeUndeleteLoader {
+    inherited sharing class FirstCascadeUndeleteLoader implements CDL_CascadeDeleteLookups.CascadeUndeleteLoader {
 
         private List<npe03__Recurring_Donation__c> relatedRecurringDonations;
 
@@ -242,7 +242,7 @@ public with sharing class ACCT_CascadeDeleteLookups_TDTM extends CDL_CascadeDele
     /*******************************************************************************************************
     * @description Class that retrieves the second children group of the undeleted Accounts.
     ********************************************************************************************************/
-    class SecondCascadeUndeleteLoader implements CDL_CascadeDeleteLookups.CascadeUndeleteLoader {
+    inherited sharing class SecondCascadeUndeleteLoader implements CDL_CascadeDeleteLookups.CascadeUndeleteLoader {
 
         private List<npe03__Recurring_Donation__c> relatedRecurringDonations;
 

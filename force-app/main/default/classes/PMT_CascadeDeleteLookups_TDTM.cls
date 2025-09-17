@@ -54,7 +54,7 @@ public with sharing class PMT_CascadeDeleteLookups_TDTM extends CDL_CascadeDelet
     /*******************************************************************************************************
     * @description Class that retrieves the children of the deleted Payments.
     ********************************************************************************************************/
-    class CascadeDeleteLoader implements CDL_CascadeDeleteLookups.CascadeDeleteLoader {
+    inherited sharing class CascadeDeleteLoader implements CDL_CascadeDeleteLookups.CascadeDeleteLoader {
         
         /*******************************************************************************************************
         * @description Retrieves the related Allocations of the deleted Payments.
@@ -73,7 +73,7 @@ public with sharing class PMT_CascadeDeleteLookups_TDTM extends CDL_CascadeDelet
     /*******************************************************************************************************
     * @description Class that retrieves the children of the undeleted Payments.
     ********************************************************************************************************/
-    class CascadeUndeleteLoader implements CDL_CascadeDeleteLookups.CascadeUndeleteLoader {
+    inherited sharing class CascadeUndeleteLoader implements CDL_CascadeDeleteLookups.CascadeUndeleteLoader {
 
         /*******************************************************************************************************
         * @description Retrieves the related Allocations of the undeleted Payments.

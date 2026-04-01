@@ -1151,14 +1151,14 @@ public with sharing class GE_GiftEntryController {
     /*******************************************************************************************************
     * @description Stores the template JSON.
     * @param id - the Id of an existing form template record if this is an update of an existing template
-    * @param name - The name that should be applied to template storage record.
+    * @param templateName - The name that should be applied to template storage record.
     * @param description - the description of the template.
     * @param formatVersion - the version id/number of the template format
     * @param templateJSON - The JSON for the FormTemplate class that is being stored.
     */
     @AuraEnabled
     public static String storeFormTemplate(String id,
-            String name,
+            String templateName,
             String description,
             String formatVersion,
             String templateJSON) {
@@ -1175,7 +1175,7 @@ public with sharing class GE_GiftEntryController {
 
         if (templateJSON != null) {
             Form_Template__c templateObj = new Form_Template__c(Id = id,
-                    Name = name,
+                    Name = templateName,
                     Description__c = description,
                     Template_JSON__c = templateJSON,
                     Format_Version__c = formatVersion);

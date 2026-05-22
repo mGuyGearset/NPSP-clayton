@@ -35,7 +35,7 @@
 * @description Implement field mapping behavior for mapping with custom metadata types
 */
 
-public with sharing class BDI_MappingServiceAdvanced implements BDI_MappingService {
+public without sharing class BDI_MappingServiceAdvanced implements BDI_MappingService {
 
     public class MappingServiceException extends Exception{}
 

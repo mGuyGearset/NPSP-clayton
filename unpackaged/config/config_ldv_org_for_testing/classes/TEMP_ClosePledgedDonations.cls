@@ -1,4 +1,4 @@
-public class TEMP_ClosePledgedDonations implements Database.Batchable<sObject> {
+public inherited sharing class TEMP_ClosePledgedDonations implements Database.Batchable<sObject> {
 
     private Integer filterByYear = 2020;
     private Integer filterMonth = 12;

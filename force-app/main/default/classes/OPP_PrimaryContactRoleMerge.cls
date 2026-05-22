@@ -117,7 +117,7 @@ public with sharing class OPP_PrimaryContactRoleMerge {
     * @description The Duplicate Primary Opportunity Contact Roles Wrapper. It contains the logic that loads  
     * and manages the duplicate Primary OCRs and the related Opportunities.
     ********************************************************************************************************/
-    class DuplicatePrimaryOCRs {
+    inherited sharing class DuplicatePrimaryOCRs {
         private Map<Id, Opportunity> opportunityRecords;
         private Map<Id, OpportunityContactRole> ocrRecordsToUpdate;
         private Map<Id, OpportunityContactRole> ocrRecordsToDelete;

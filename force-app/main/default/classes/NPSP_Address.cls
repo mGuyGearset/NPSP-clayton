@@ -32,7 +32,7 @@
 * @date 2021
 * @description Address entity class in NPSP.
 */
-public inherited sharing class NPSP_Address implements IAddress {
+public without sharing class NPSP_Address implements IAddress {
 
     private Address__c address;
     private Address__c oldAddress;

@@ -61,7 +61,7 @@ public with sharing class RD_CascadeDeleteLookups_TDTM extends CDL_CascadeDelete
     /*******************************************************************************************************
     * @description Class that retrieves the children of the deleted Recurring Donations.
     ********************************************************************************************************/
-    class CascadeDeleteLoader implements CDL_CascadeDeleteLookups.CascadeDeleteLoader {
+    inherited sharing class CascadeDeleteLoader implements CDL_CascadeDeleteLookups.CascadeDeleteLoader {
         
         /*******************************************************************************************************
         * @description Retrieves the related Opportunities and Allocations of the deleted Recurring Donations.
@@ -94,7 +94,7 @@ public with sharing class RD_CascadeDeleteLookups_TDTM extends CDL_CascadeDelete
     /*******************************************************************************************************
     * @description Class that retrieves the first children group of the undeleted Recurring Donations.
     ********************************************************************************************************/
-    class FirstCascadeUndeleteLoader implements CDL_CascadeDeleteLookups.CascadeUndeleteLoader {
+    inherited sharing class FirstCascadeUndeleteLoader implements CDL_CascadeDeleteLookups.CascadeUndeleteLoader {
 
         private List<Opportunity> relatedOpportunities;
 
@@ -141,7 +141,7 @@ public with sharing class RD_CascadeDeleteLookups_TDTM extends CDL_CascadeDelete
     /*******************************************************************************************************
     * @description Class that retrieves the second children group of the undeleted Recurring Donations.
     ********************************************************************************************************/
-    class SecondCascadeUndeleteLoader implements CDL_CascadeDeleteLookups.CascadeUndeleteLoader {
+    inherited sharing class SecondCascadeUndeleteLoader implements CDL_CascadeDeleteLookups.CascadeUndeleteLoader {
         private List<Opportunity> relatedOpportunities;
 
         /*********************************************************************************************************

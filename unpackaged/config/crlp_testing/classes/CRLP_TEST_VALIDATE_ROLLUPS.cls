@@ -38,7 +38,7 @@
 //   - STEP 4: Optional: Delete the test data when done
 //   CRLP_TEST_VALIDATE_ROLLUPS.deleteTestData();
 */
-public class CRLP_TEST_VALIDATE_ROLLUPS {
+public inherited sharing class CRLP_TEST_VALIDATE_ROLLUPS {
 
     // ========================================================================
     // NOTE: When testing in a multi-currency org, set up CAD with this rate:
@@ -211,7 +211,7 @@ public class CRLP_TEST_VALIDATE_ROLLUPS {
     * limit issues. Plus, to avoid lock errors on the Account object because of the two Account Soft
     * Credit jobs, these are split into chained Queueables
     */
-    private class ExecuteCustomizableRollupsPart1 implements System.Queueable {
+    private inherited sharing class ExecuteCustomizableRollupsPart1 implements System.Queueable {
         List<Id> acctIds;
         List<Id> contactIds;
 

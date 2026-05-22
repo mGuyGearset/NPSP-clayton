@@ -54,7 +54,7 @@ public with sharing class CON_CascadeDeleteLookups_TDTM extends CDL_CascadeDelet
     /*******************************************************************************************************
     * @description Class that retrieves the children of the deleted Contacts.
     ********************************************************************************************************/
-    class CascadeDeleteLoader implements CDL_CascadeDeleteLookups.CascadeDeleteLoader {
+    inherited sharing class CascadeDeleteLoader implements CDL_CascadeDeleteLookups.CascadeDeleteLoader {
         
         /*******************************************************************************************************
         * @description Retrieves the related Relationships of the deleted Contacts.
@@ -79,7 +79,7 @@ public with sharing class CON_CascadeDeleteLookups_TDTM extends CDL_CascadeDelet
     /*******************************************************************************************************
     * @description Class that retrieves the children of the undeleted Contacts.
     ********************************************************************************************************/
-    class CascadeUndeleteLoader implements CDL_CascadeDeleteLookups.CascadeUndeleteLoader {
+    inherited sharing class CascadeUndeleteLoader implements CDL_CascadeDeleteLookups.CascadeUndeleteLoader {
 
         /*******************************************************************************************************
         * @description Retrieves the Relationships of the undeleted Contacts.
